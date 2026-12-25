@@ -7,7 +7,6 @@
     import { countryCounts, formatNumber, totalPages } from '$lib/stats';
 </script>
 
-<!-- #AI-HELP: description for search engines -->
 <Layout
     title="Bücher | Die Buchclub"
     description="Alle {books.length} Romane von Frauen, die wir in unserem Buchclub in Wien bisher besprochen haben, die neuesten zuerst."

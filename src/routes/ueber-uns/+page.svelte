@@ -9,7 +9,6 @@
     onMount(() => countSections('ueber-uns'));
 </script>
 
-<!-- #AI-HELP: description for search engines -->
 <Layout
     title="Über uns | Die Buchclub"
     description="Wer zu uns kommt, wie ein Treffen in Wien abläuft und was wir mit „feministisch lesen“ meinen."

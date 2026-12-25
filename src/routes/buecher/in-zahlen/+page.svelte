@@ -31,7 +31,6 @@
 </script>
 
 <!-- All numbers are counted from the book files. -->
-<!-- #AI-HELP: description for search engines -->
 <Layout
     title="Bücher in Zahlen | Die Buchclub"
     description="Woher unsere Autorinnen kommen, wie dick unsere Bücher sind und welche Themen oft vorkommen."

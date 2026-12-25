@@ -16,7 +16,6 @@
     ].filter(([, value]) => value);
 </script>
 
-<!-- #AI-HELP: description for search engines -->
 <Layout
     title="{book.title} von {book.author} | Die Buchclub"
     description="Wir haben „{book.title}“ von {book.author} im {formatDiscussed(book)} in unserem Buchclub in Wien besprochen. Worum es geht und wer das Buch geschrieben hat."
@@ -37,14 +36,14 @@
         </div>
     </div>
 
-    <!-- A section only shows once its text is in the book file. -->
+    <!-- A section only shows once its text is in the book file. "TBD" does not count as a text. -->
     {#if book.summary}
         <Section id="inhalt" title="Worum geht’s?">
             <p class="whitespace-pre-line">{book.summary}</p>
         </Section>
     {/if}
 
-    {#if book.aboutAuthor}
+    {#if book.aboutAuthor && book.aboutAuthor !== 'TBD'}
         <Section id="autorin" title="Über {book.author}">
             <p class="whitespace-pre-line">{book.aboutAuthor}</p>
         </Section>

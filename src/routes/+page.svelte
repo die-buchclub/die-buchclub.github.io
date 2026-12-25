@@ -13,7 +13,6 @@
     ];
 </script>
 
-<!-- #AI-HELP: title and description for search engines -->
 <Layout
     title="Die Buchclub | Feministischer Buchclub in Wien"
     description="Wir sind Bücherwürmer aus Wien und lesen monatlich Romane von Frauen. Alle sind jederzeit herzlich eingeladen, egal ob Frau* oder nicht."

@@ -6,7 +6,6 @@
     import { countEvent } from '$lib/tracking';
 </script>
 
-<!-- #AI-HELP: description for search engines -->
 <Layout
     title="Mitmachen | Die Buchclub"
     description="So kommst du zu unseren Treffen in Wien: Tritt der WhatsApp-Community bei und such dir ein Buch aus. Mit Antworten auf häufige Fragen."
