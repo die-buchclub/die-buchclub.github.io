@@ -4,11 +4,7 @@
     import Layout from '$lib/layout.svelte';
     import Section from '$lib/section.svelte';
     import Shelf from '$lib/shelf.svelte';
-
-    const countries = new Set(books.flatMap((book) => book.country)).size;
-    const pages = books.reduce((sum, book) => sum + book.pages, 0);
-    // 6556 becomes 6.556
-    const format = (n: number) => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
+    import { countryCounts, formatNumber, totalPages } from '$lib/stats';
 </script>
 
 <!-- #AI-HELP: page title and all section headings -->
@@ -28,7 +24,7 @@
 
     <Section id="in-zahlen" title="Bücher in Zahlen">
         <!-- #AI-HELP: the numbers are counted from the book files -->
-        <p>{books.length} Bücher, {countries} Länder, {format(pages)} Seiten.</p>
+        <p>{books.length} Bücher, {countryCounts.length} Länder, {formatNumber(totalPages)} Seiten.</p>
         <!-- #AI-HELP: link text -->
         <p><a class="link" href="{base}/buecher/in-zahlen/">Zu Karte und Diagrammen</a></p>
     </Section>
