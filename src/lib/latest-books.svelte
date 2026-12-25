@@ -43,14 +43,13 @@
             </li>
         {/each}
         <li>
-            <!-- #AI-HELP: text on the fourth cover. The number is counted from the book files. -->
+            <!-- The number is counted from the book files. -->
             <a id="alle-buecher-cover" class="cover all-books" href="{base}/buecher/">
                 <span>Alle {books.length} Bücher ansehen</span>
             </a>
         </li>
     </ul>
 
-    <!-- #AI-HELP: names of the arrows for screen readers -->
     <button
         id="pfeil-zurueck"
         class="previous btn btn-circle btn-outline btn-sm"

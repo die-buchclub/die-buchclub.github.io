@@ -3,11 +3,15 @@
     import { faqs } from '$lib/faqs';
     import Layout from '$lib/layout.svelte';
     import Section from '$lib/section.svelte';
+    import { countEvent } from '$lib/tracking';
 </script>
 
-<!-- #AI-HELP: page title and all section headings -->
-<Layout title="Mitmachen | Die Buchclub" joinPrompt={false}>
-    <!-- #AI-HELP: heading and the three steps -->
+<!-- #AI-HELP: description for search engines -->
+<Layout
+    title="Mitmachen | Die Buchclub"
+    description="So kommst du zu unseren Treffen in Wien: Tritt der WhatsApp-Community bei und such dir ein Buch aus. Mit Antworten auf häufige Fragen."
+    joinPrompt={false}
+>
     <h1 id="seitentitel">Komm dazu</h1>
     <ol id="schritte" class="mt-4 list-decimal space-y-2 pl-6 text-lg">
         <li>Tritt unserer WhatsApp-Community bei.</li>
@@ -16,13 +20,11 @@
     </ol>
 
     <Section id="nummer" title="Wer sieht meine Nummer?">
-        <!-- #AI-HELP -->
         <p>
             In der Community sehen nur die Admins deine Nummer. Trittst du der Gruppe für ein Treffen bei, sehen sie
             auch die anderen in dieser Gruppe.
         </p>
-        <!-- #AI-HELP: button text -->
-        <p><a id="whatsapp-button" class="btn btn-primary" href={whatsapp}>WhatsApp öffnen</a></p>
+        <p><a id="whatsapp-button" class="btn btn-primary" href={whatsapp} on:click={() => countEvent('whatsapp-button', 'WhatsApp öffnen')}>WhatsApp öffnen</a></p>
     </Section>
 
     <Section id="fragen" title="Häufige Fragen">
@@ -38,8 +40,7 @@
         {/each}
     </Section>
 
-    <Section id="kontakt" title="Lieber erst fragen?">
-        <!-- #AI-HELP -->
+    <Section id="kontakt" title="Keine Antwort gefunden?">
         <p>Schreib uns, wir freuen uns.</p>
         <p class="flex flex-wrap gap-3">
             <a id="email-button" class="btn btn-outline" href="mailto:{email}">E-Mail</a>

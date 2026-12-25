@@ -5,7 +5,6 @@
     import Layout from '$lib/layout.svelte';
     import Section from '$lib/section.svelte';
 
-    // #AI-HELP
     const facts = [
         ['wie-oft', 'Wie oft?', 'Etwa einmal im Monat'],
         ['wann', 'Wann?', 'Meist am Samstagabend'],
@@ -14,8 +13,12 @@
     ];
 </script>
 
-<!-- #AI-HELP: all headings, link and button texts -->
-<Layout width="full">
+<!-- #AI-HELP: title and description for search engines -->
+<Layout
+    title="Die Buchclub | Feministischer Buchclub in Wien"
+    description="Wir sind Bücherwürmer aus Wien und lesen monatlich Romane von Frauen. Alle sind jederzeit herzlich eingeladen, egal ob Frau* oder nicht."
+    width="full"
+>
     <CoverRiver />
 
     <!--
@@ -25,9 +28,9 @@
     <div class="mx-auto flex w-full max-w-6xl flex-1 flex-col lg:px-6">
         <div id="mittelspalte" class="flex-1 bg-base-100 px-4 py-10 sm:px-6 lg:px-12">
             <h1 id="seitentitel" class="sm:!text-5xl">Die Buchclub</h1>
-            <!-- #AI-HELP -->
             <p id="einleitung" class="mt-4 max-w-2xl text-lg">
-                Wir sind Bücherwürmer aus Wien und lesen Bücher von Frauen. Alle sind herzlich eingeladen, ob Frau* oder nicht.
+                Wir sind Bücherwürmer aus Wien und lesen monatlich Romane von Frauen. Alle sind jederzeit herzlich eingeladen, egal ob
+                Frau* oder nicht.
             </p>
             <p class="mt-6"><a id="start-button" class="btn btn-primary" href="{base}/mitmachen/">Ich will mitmachen</a></p>
 
@@ -49,18 +52,18 @@
 
             <div class="grid gap-x-8 sm:grid-cols-2">
                 <Section id="passt" title="Passt zu dir, wenn …">
-                    <!-- #AI-HELP -->
                     <ul class="list-disc space-y-2 pl-6">
                         <li>du gern liest und danach darüber reden willst</li>
                         <li>du neue Leute kennenlernen magst</li>
-                        <li>du auch mal abschweifst</li>
+                        <li>du lieber flexibel aussuchst, bei welchem Buch du mitmachen willst</li>
+                        <li>du es magst, wenn ein Gespräch auch mal abschweift</li>
                     </ul>
                 </Section>
                 <Section id="passt-nicht" title="Eher nicht, wenn …">
-                    <!-- #AI-HELP -->
                     <ul class="list-disc space-y-2 pl-6">
                         <li>du eine Runde für Literaturtheorie suchst</li>
                         <li>du nur online dabei sein kannst</li>
+                        <li>du keinen Kuchen, Kaffee oder Tee magst</li>
                     </ul>
                 </Section>
             </div>

@@ -8,7 +8,6 @@
     export let data: PageData;
     $: book = data.book;
 
-    // #AI-HELP: names of the facts
     $: facts = [
         ['Originaltitel', book.originalTitle],
         ['Erstveröffentlichung', book.publicationYear],
@@ -17,7 +16,11 @@
     ].filter(([, value]) => value);
 </script>
 
-<Layout title="{book.title} von {book.author} | Die Buchclub">
+<!-- #AI-HELP: description for search engines -->
+<Layout
+    title="{book.title} von {book.author} | Die Buchclub"
+    description="Wir haben „{book.title}“ von {book.author} im {formatDiscussed(book)} in unserem Buchclub in Wien besprochen. Worum es geht und wer das Buch geschrieben hat."
+>
     <div class="flex flex-wrap gap-6 sm:flex-nowrap">
         <img id="buch-cover" class="w-36 shrink-0 self-start shadow-md sm:w-48" src="{base}{book.coverSrc}" alt="Cover: {book.title}" />
         <div class="min-w-0 hyphens-auto break-words">
@@ -34,7 +37,7 @@
         </div>
     </div>
 
-    <!-- #AI-HELP: both headings. A section only shows once its text is in the book file. -->
+    <!-- A section only shows once its text is in the book file. -->
     {#if book.summary}
         <Section id="inhalt" title="Worum geht’s?">
             <p class="whitespace-pre-line">{book.summary}</p>
@@ -47,7 +50,6 @@
         </Section>
     {/if}
 
-    <!-- #AI-HELP: link texts -->
     <nav id="weitere-buecher" class="mt-12 border-t border-base-300 pt-4" aria-label="Weitere Bücher">
         <div class="flex justify-between gap-6">
             {#if data.newer}

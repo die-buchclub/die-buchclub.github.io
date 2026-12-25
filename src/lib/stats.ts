@@ -38,7 +38,7 @@ const byPages = [...books].sort((a, b) => a.pages - b.pages);
 export const thinnestBook = byPages[0];
 export const thickestBook = byPages[byPages.length - 1];
 
-// #AI-HELP: the labels of the page and period groups. `from` belongs to the group, `to` to the next one.
+// `from` belongs to the group, `to` to the next one.
 const pageGroups = [
     { label: 'unter 150', from: 0, to: 150 },
     { label: '150 bis 199', from: 150, to: 200 },

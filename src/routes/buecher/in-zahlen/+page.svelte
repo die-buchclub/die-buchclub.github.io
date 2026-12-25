@@ -18,22 +18,25 @@
     } from '$lib/stats';
     import WorldMap from '$lib/world-map.svelte';
 
-    // #AI-HELP: names of the big numbers
     const totals = [
         ['Bücher', books.length],
         ['Seiten', totalPages],
         ['Länder', countryCounts.length]
     ] as const;
 
-    // #AI-HELP
     const extremes = [
         ['Das dünnste', thinnestBook],
         ['Das dickste', thickestBook]
     ] as const;
 </script>
 
-<!-- All numbers are counted from the book files. #AI-HELP: page title, all headings and link texts -->
-<Layout title="Bücher in Zahlen | Die Buchclub" width="wide">
+<!-- All numbers are counted from the book files. -->
+<!-- #AI-HELP: description for search engines -->
+<Layout
+    title="Bücher in Zahlen | Die Buchclub"
+    description="Woher unsere Autorinnen kommen, wie dick unsere Bücher sind und welche Themen oft vorkommen."
+    width="wide"
+>
     <h1 id="seitentitel">Bücher in Zahlen</h1>
 
     <dl id="kennzahlen" class="mt-6 flex flex-wrap gap-x-10 gap-y-4">
@@ -46,19 +49,16 @@
     </dl>
 
     <Section id="karte" title="Wurzeln unserer Autorinnen">
-        <!-- #AI-HELP -->
         <WorldMap highlighted={countryShapeNames} label="Weltkarte mit den Ländern aus der Liste darunter" />
         <ul id="laender-liste" class="flex flex-wrap gap-x-6 gap-y-2">
             {#each countryCounts as { label, count } (label)}
                 <li>{label} <strong>{count}</strong></li>
             {/each}
         </ul>
-        <!-- #AI-HELP -->
         <p class="text-sm">Manche Autorinnen haben Wurzeln in zwei Ländern und zählen für beide.</p>
     </Section>
 
     <Section id="seiten" title="Wie dick sind unsere Bücher?">
-        <!-- #AI-HELP -->
         <p>Anzahl der Bücher nach Seiten</p>
         <Bars id="seiten-balken" counts={pageCounts} />
         <ul id="duennstes-dickstes">
@@ -97,7 +97,6 @@
     </Section>
 
     <Section id="themen" title="Worum es oft geht">
-        <!-- #AI-HELP -->
         <p>Themen, die in mindestens zwei Büchern vorkommen. Je größer das Wort, desto mehr Bücher.</p>
         <ul id="themen-wolke" class="flex max-w-4xl flex-wrap items-baseline justify-center gap-x-5 gap-y-1 leading-tight text-primary">
             {#each sharedKeywords as { label, count } (label)}

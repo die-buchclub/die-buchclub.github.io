@@ -1,6 +1,5 @@
 /** Questions to think about while reading, taken from the old page "Feministische Literaturkritik". */
 export const questions = [
-    // #AI-HELP: only lightly edited
     'Aus wessen Perspektive wird erzählt?',
     'Welche Themen werden behandelt? Was nimmst du für dich mit?',
     'Welche Frauenfiguren gibt es? Wer sind sie?',
