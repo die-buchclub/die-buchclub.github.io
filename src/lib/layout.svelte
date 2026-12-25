@@ -13,7 +13,7 @@
     const widths = {
         text: 'max-w-2xl px-4 py-10',
         wide: 'max-w-6xl px-4 py-10',
-        full: ''
+        full: 'flex flex-col'
     };
 </script>
 

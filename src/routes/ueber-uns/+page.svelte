@@ -7,9 +7,9 @@
 
 <!-- #AI-HELP: page title and all section headings -->
 <Layout title="Über uns | Die Buchclub">
-    <h1>Über uns</h1>
+    <h1 id="seitentitel">Über uns</h1>
     <!-- #AI-HELP -->
-    <p class="mt-4 text-lg">Wir sind Bücherwürmer aus Wien, die gern lesen und noch lieber darüber reden.</p>
+    <p id="einleitung" class="mt-4 text-lg">Wir sind Bücherwürmer aus Wien, die gern lesen und noch lieber darüber reden.</p>
 
     <Section id="wer-kommt" title="Wer kommt?">
         <!-- #AI-HELP -->
@@ -32,7 +32,7 @@
             Freitag oder Sonntag.
         </p>
         <!-- #AI-HELP -->
-        <ol class="list-decimal space-y-2 pl-6">
+        <ol id="ablauf" class="list-decimal space-y-2 pl-6">
             <li>Wir setzen uns zusammen, plaudern und bestellen Getränke.</li>
             <li>Etwa eine Stunde reden wir frei über das Buch.</li>
             <li>Dann schweifen wir ab und plaudern meist noch 1 bis 1,5 Stunden weiter.</li>

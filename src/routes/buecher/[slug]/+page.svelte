@@ -19,11 +19,11 @@
 
 <Layout title="{book.title} von {book.author} | Die Buchclub">
     <div class="flex flex-wrap gap-6 sm:flex-nowrap">
-        <img class="w-36 shrink-0 self-start shadow-md sm:w-48" src="{base}{book.coverSrc}" alt="Cover: {book.title}" />
+        <img id="buch-cover" class="w-36 shrink-0 self-start shadow-md sm:w-48" src="{base}{book.coverSrc}" alt="Cover: {book.title}" />
         <div class="min-w-0 hyphens-auto break-words">
-            <h1 class="!text-3xl">{book.title}</h1>
-            <p class="mt-2 text-lg">{book.author}</p>
-            <dl class="mt-5 space-y-2">
+            <h1 id="seitentitel" class="!text-3xl">{book.title}</h1>
+            <p id="buch-autorin" class="mt-2 text-lg">{book.author}</p>
+            <dl id="buch-fakten" class="mt-5 space-y-2">
                 {#each facts as [name, value]}
                     <div>
                         <dt class="text-sm">{name}</dt>
@@ -48,15 +48,15 @@
     {/if}
 
     <!-- #AI-HELP: link texts -->
-    <nav class="mt-12 border-t border-base-300 pt-4" aria-label="Weitere Bücher">
+    <nav id="weitere-buecher" class="mt-12 border-t border-base-300 pt-4" aria-label="Weitere Bücher">
         <div class="flex justify-between gap-6">
             {#if data.newer}
-                <a class="link-hover py-2" href="{base}/buecher/{bookSlug(data.newer)}/">← {data.newer.title}</a>
+                <a id="neueres-buch" class="link-hover py-2" href="{base}/buecher/{bookSlug(data.newer)}/">← {data.newer.title}</a>
             {/if}
             {#if data.older}
-                <a class="link-hover ml-auto py-2 text-right" href="{base}/buecher/{bookSlug(data.older)}/">{data.older.title} →</a>
+                <a id="aelteres-buch" class="link-hover ml-auto py-2 text-right" href="{base}/buecher/{bookSlug(data.older)}/">{data.older.title} →</a>
             {/if}
         </div>
-        <p class="mt-4 text-center"><a class="link" href="{base}/buecher/">Alle Bücher</a></p>
+        <p class="mt-4 text-center"><a id="alle-buecher-link" class="link" href="{base}/buecher/">Alle Bücher</a></p>
     </nav>
 </Layout>

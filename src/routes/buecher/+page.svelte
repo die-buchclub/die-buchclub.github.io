@@ -9,9 +9,9 @@
 
 <!-- #AI-HELP: page title and all section headings -->
 <Layout title="Bücher | Die Buchclub" width="wide">
-    <h1>Unsere Bücher</h1>
+    <h1 id="seitentitel">Unsere Bücher</h1>
     <!-- #AI-HELP -->
-    <p class="mt-4 max-w-2xl text-lg">
+    <p id="einleitung" class="mt-4 max-w-2xl text-lg">
         Wir lesen Romane von Frauen, meist unter 350 Seiten. Das Genre ist offen. Hier stehen alle Bücher, die wir
         bisher besprochen haben, die neuesten zuerst.
     </p>
@@ -26,7 +26,7 @@
         <!-- #AI-HELP: the numbers are counted from the book files -->
         <p>{books.length} Bücher, {countryCounts.length} Länder, {formatNumber(totalPages)} Seiten.</p>
         <!-- #AI-HELP: link text -->
-        <p><a class="link" href="{base}/buecher/in-zahlen/">Zu Karte und Diagrammen</a></p>
+        <p><a id="in-zahlen-link" class="link" href="{base}/buecher/in-zahlen/">Zu Karte und Diagrammen</a></p>
     </Section>
 
     <Section id="vorschlagen" title="Buch vorschlagen">

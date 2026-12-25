@@ -34,9 +34,9 @@
 
 <!-- All numbers are counted from the book files. #AI-HELP: page title, all headings and link texts -->
 <Layout title="Bücher in Zahlen | Die Buchclub" width="wide">
-    <h1>Bücher in Zahlen</h1>
+    <h1 id="seitentitel">Bücher in Zahlen</h1>
 
-    <dl class="mt-6 flex flex-wrap gap-x-10 gap-y-4">
+    <dl id="kennzahlen" class="mt-6 flex flex-wrap gap-x-10 gap-y-4">
         {#each totals as [name, value]}
             <div class="flex flex-col-reverse">
                 <dt>{name}</dt>
@@ -48,7 +48,7 @@
     <Section id="karte" title="Wurzeln unserer Autorinnen">
         <!-- #AI-HELP -->
         <WorldMap highlighted={countryShapeNames} label="Weltkarte mit den Ländern aus der Liste darunter" />
-        <ul class="flex flex-wrap gap-x-6 gap-y-2">
+        <ul id="laender-liste" class="flex flex-wrap gap-x-6 gap-y-2">
             {#each countryCounts as { label, count } (label)}
                 <li>{label} <strong>{count}</strong></li>
             {/each}
@@ -60,8 +60,8 @@
     <Section id="seiten" title="Wie dick sind unsere Bücher?">
         <!-- #AI-HELP -->
         <p>Anzahl der Bücher nach Seiten</p>
-        <Bars counts={pageCounts} />
-        <ul>
+        <Bars id="seiten-balken" counts={pageCounts} />
+        <ul id="duennstes-dickstes">
             {#each extremes as [name, book]}
                 <li>
                     {name}: <a class="link" href="{base}/buecher/{bookSlug(book)}/">{book.title}</a>, {book.pages} Seiten
@@ -71,7 +71,7 @@
     </Section>
 
     <Section id="erstveroeffentlichung" title="Erstveröffentlichung">
-        <ol class="max-w-2xl border-l-2 border-primary">
+        <ol id="zeitleiste" class="max-w-2xl border-l-2 border-primary">
             {#each booksByPeriod as { label, books } (label)}
                 <li class="relative pb-6 pl-6 last:pb-0">
                     <span class="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full bg-primary" aria-hidden="true"></span>
@@ -93,13 +93,13 @@
     </Section>
 
     <Section id="genres" title="Genres">
-        <Bars counts={genreCounts} />
+        <Bars id="genre-balken" counts={genreCounts} />
     </Section>
 
     <Section id="themen" title="Worum es oft geht">
         <!-- #AI-HELP -->
         <p>Themen, die in mindestens zwei Büchern vorkommen. Je größer das Wort, desto mehr Bücher.</p>
-        <ul class="flex max-w-4xl flex-wrap items-baseline justify-center gap-x-5 gap-y-1 leading-tight text-primary">
+        <ul id="themen-wolke" class="flex max-w-4xl flex-wrap items-baseline justify-center gap-x-5 gap-y-1 leading-tight text-primary">
             {#each sharedKeywords as { label, count } (label)}
                 <li style="font-size: {0.55 + count * 0.3}rem">
                     {label}<span class="sr-only"> ({count} Bücher)</span>
@@ -108,5 +108,5 @@
         </ul>
     </Section>
 
-    <p class="mt-10"><a class="link" href="{base}/buecher/">Zurück zu den Büchern</a></p>
+    <p class="mt-10"><a id="zurueck-link" class="link" href="{base}/buecher/">Zurück zu den Büchern</a></p>
 </Layout>

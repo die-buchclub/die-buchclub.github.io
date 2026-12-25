@@ -8,7 +8,7 @@
 
 <ul class="shelf">
     {#each books as book (book.id)}
-        <li>
+        <li id="buch-{book.id}">
             <a href="{base}/buecher/{bookSlug(book)}/">
                 <span class="stand">
                     <span class="book">

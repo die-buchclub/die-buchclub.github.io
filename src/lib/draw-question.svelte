@@ -10,8 +10,8 @@
     }
 </script>
 
-<div class="mt-5 rounded-lg bg-neutral p-5 text-neutral-content">
+<div id="fragen-box" class="mt-5 rounded-lg bg-neutral p-5 text-neutral-content">
     <p class="flex min-h-14 items-center text-lg font-bold" aria-live="polite">{questions[current]}</p>
     <!-- #AI-HELP: button text -->
-    <button class="btn btn-outline mt-3" type="button" on:click={draw}>Neue Frage ziehen</button>
+    <button id="fragen-button" class="btn btn-outline mt-3" type="button" on:click={draw}>Neue Frage ziehen</button>
 </div>

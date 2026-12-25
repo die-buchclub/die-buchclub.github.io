@@ -8,8 +8,8 @@
 <!-- #AI-HELP: page title and all section headings -->
 <Layout title="Mitmachen | Die Buchclub" joinPrompt={false}>
     <!-- #AI-HELP: heading and the three steps -->
-    <h1>Komm dazu</h1>
-    <ol class="mt-4 list-decimal space-y-2 pl-6 text-lg">
+    <h1 id="seitentitel">Komm dazu</h1>
+    <ol id="schritte" class="mt-4 list-decimal space-y-2 pl-6 text-lg">
         <li>Tritt unserer WhatsApp-Community bei.</li>
         <li>Such dir ein Treffen aus und tritt der Gruppe dafür bei.</li>
         <li>Komm vorbei!</li>
@@ -22,12 +22,12 @@
             auch die anderen in dieser Gruppe.
         </p>
         <!-- #AI-HELP: button text -->
-        <p><a class="btn btn-primary" href={whatsapp}>WhatsApp öffnen</a></p>
+        <p><a id="whatsapp-button" class="btn btn-primary" href={whatsapp}>WhatsApp öffnen</a></p>
     </Section>
 
     <Section id="fragen" title="Häufige Fragen">
-        {#each faqs as { question, answer }}
-            <details class="collapse collapse-arrow bg-base-200">
+        {#each faqs as { question, answer }, i}
+            <details id="frage-{i + 1}" class="collapse collapse-arrow bg-base-200">
                 <summary class="collapse-title font-bold">{question}</summary>
                 <div class="collapse-content space-y-2">
                     {#each answer as paragraph}
@@ -42,8 +42,8 @@
         <!-- #AI-HELP -->
         <p>Schreib uns, wir freuen uns.</p>
         <p class="flex flex-wrap gap-3">
-            <a class="btn btn-outline" href="mailto:{email}">E-Mail</a>
-            <a class="btn btn-outline" href={instagram}>Instagram</a>
+            <a id="email-button" class="btn btn-outline" href="mailto:{email}">E-Mail</a>
+            <a id="instagram-button" class="btn btn-outline" href={instagram}>Instagram</a>
         </p>
         <p>{email}</p>
     </Section>

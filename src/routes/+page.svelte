@@ -1,38 +1,69 @@
-<script>
-    import Layout from '../lib/layout.svelte';
-    import ConveyorShelf from './conveyor-shelf.svelte';
-    import { base } from "$app/paths";
+<script lang="ts">
+    import { base } from '$app/paths';
+    import LatestBooks from '$lib/latest-books.svelte';
+    import CoverRiver from '$lib/cover-river.svelte';
+    import Layout from '$lib/layout.svelte';
+    import Section from '$lib/section.svelte';
+
+    // #AI-HELP
+    const facts = [
+        ['wie-oft', 'Wie oft?', 'Etwa einmal im Monat'],
+        ['wann', 'Wann?', 'Meist am Samstagabend'],
+        ['wo', 'Wo?', 'In einem Café in Wien'],
+        ['wie-viele', 'Wie viele?', 'Meist 6 bis 8 Leute']
+    ];
 </script>
 
+<!-- #AI-HELP: all headings, link and button texts -->
 <Layout width="full">
-    <div class="hero bg-base-200 min-h-screen relative overflow-hidden">
+    <CoverRiver />
 
-        <div class="absolute inset-0">
-            <ConveyorShelf />
-        </div>
+    <!--
+        The column in the middle is as wide as the content of the menu, from the logo to the Mitmachen button.
+        It has its own background, so that the covers only show left and right of it, also in a very tall window.
+    -->
+    <div class="mx-auto flex w-full max-w-6xl flex-1 flex-col lg:px-6">
+        <div id="mittelspalte" class="flex-1 bg-base-100 px-4 py-10 sm:px-6 lg:px-12">
+            <h1 id="seitentitel" class="sm:!text-5xl">Die Buchclub</h1>
+            <!-- #AI-HELP -->
+            <p id="einleitung" class="mt-4 max-w-2xl text-lg">
+                Wir sind Bücherwürmer aus Wien und lesen Bücher von Frauen. Alle sind herzlich eingeladen, ob Frau* oder nicht.
+            </p>
+            <p class="mt-6"><a id="start-button" class="btn btn-primary" href="{base}/mitmachen/">Ich will mitmachen</a></p>
 
-        <div class="absolute inset-0 bg-white/40"></div>
+            <Section id="zuletzt-gelesen" title="Zuletzt gelesen">
+                <LatestBooks />
+            </Section>
 
-        <div class="hero-content text-center relative z-10">
-            <div class="max-w-md bg-white/85 p-6 rounded-lg shadow-lg">
-                <h1 class="text-5xl font-bold">Servus, Lust auf gute Bücher?</h1>
-                <p class="py-6">
-                    Hier sammeln sich Bücherwürmer aus Wien, die sich immer mal wieder treffen,
-                    um <strong>Bücher von Frauen</strong> zu besprechen.
-                </p>
-                <p class="py-6">
-                    Es sind alle Interresierten, ob Frau* oder nicht, herzlich eingeladen!
-                </p>
-                <a class="btn btn-primary" href="{base}/mitmachen/">Ich will mitmachen!</a>
-                <a class="btn btn-secondary browse" href="{base}/buecher/">Bücherregal stöbern</a>
+            <Section id="auf-einen-blick" title="Auf einen Blick">
+                <dl class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                    {#each facts as [id, name, value]}
+                        <div {id} class="rounded-lg bg-base-200 p-4">
+                            <dt class="text-sm">{name}</dt>
+                            <dd class="font-bold">{value}</dd>
+                        </div>
+                    {/each}
+                </dl>
+                <p><a id="mehr-ueber-uns-link" class="link" href="{base}/ueber-uns/">Mehr über uns und die Treffen</a></p>
+            </Section>
+
+            <div class="grid gap-x-8 sm:grid-cols-2">
+                <Section id="passt" title="Passt zu dir, wenn …">
+                    <!-- #AI-HELP -->
+                    <ul class="list-disc space-y-2 pl-6">
+                        <li>du gern liest und danach darüber reden willst</li>
+                        <li>du neue Leute kennenlernen magst</li>
+                        <li>du auch mal abschweifst</li>
+                    </ul>
+                </Section>
+                <Section id="passt-nicht" title="Eher nicht, wenn …">
+                    <!-- #AI-HELP -->
+                    <ul class="list-disc space-y-2 pl-6">
+                        <li>du eine Runde für Literaturtheorie suchst</li>
+                        <li>du nur online dabei sein kannst</li>
+                    </ul>
+                </Section>
             </div>
         </div>
-
     </div>
 </Layout>
-
-<style>
-    .browse {
-        margin-top: 5px;
-    }
-</style>
