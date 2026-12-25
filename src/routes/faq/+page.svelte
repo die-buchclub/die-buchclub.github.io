@@ -25,7 +25,7 @@
     }
 </style>
 
-<Layout>
+<Layout width="wide">
     <div class="main">
         <h3 class="title">FAQ's</h3>
         <div class="faqs">

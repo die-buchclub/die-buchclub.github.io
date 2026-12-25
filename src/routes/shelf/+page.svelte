@@ -32,7 +32,7 @@
     }
 </style>
 
-<Layout>
+<Layout width="wide">
     <div class="main">
         <div class="title-container">
             <h3 class="title">

@@ -1,9 +1,10 @@
 <script>
     import Layout from '../lib/layout.svelte';
     import ConveyorShelf from './conveyor-shelf.svelte';
+    import { base } from "$app/paths";
 </script>
 
-<Layout>
+<Layout width="full">
     <div class="hero bg-base-200 min-h-screen relative overflow-hidden">
 
         <div class="absolute inset-0">
@@ -22,8 +23,8 @@
                 <p class="py-6">
                     Es sind alle Interresierten, ob Frau* oder nicht, herzlich eingeladen!
                 </p>
-                <a class="btn btn-primary" href="./join">Ich will mitmachen!</a>
-                <a class="btn btn-secondary browse" href="./shelf">Bücherregal stöbern</a>
+                <a class="btn btn-primary" href="{base}/mitmachen/">Ich will mitmachen!</a>
+                <a class="btn btn-secondary browse" href="{base}/buecher/">Bücherregal stöbern</a>
             </div>
         </div>
 

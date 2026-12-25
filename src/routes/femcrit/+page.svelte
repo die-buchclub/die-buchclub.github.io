@@ -62,7 +62,7 @@
     }
 </style>
 
-<Layout>
+<Layout width="wide">
     <div class="main">
         <h3 class="title">Feministische Literaturkritik</h3>
         <div class="about">

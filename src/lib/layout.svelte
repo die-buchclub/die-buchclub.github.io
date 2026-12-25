@@ -1,37 +1,33 @@
-<script>
+<script lang="ts">
     import Header from './header.svelte';
     import Footer from './footer.svelte';
+    import JoinPrompt from './join-prompt.svelte';
+
+    /** Title in the browser tab */
+    export let title = 'Die Buchclub';
+    /** "text" is a narrow column for reading, "wide" fits the shelf and charts, "full" goes edge to edge */
+    export let width: 'text' | 'wide' | 'full' = 'text';
+    /** The closing part with the button to Mitmachen */
+    export let joinPrompt = true;
+
+    const widths = {
+        text: 'max-w-2xl px-4 py-10',
+        wide: 'max-w-6xl px-4 py-10',
+        full: ''
+    };
 </script>
 
-<style>
-    main {
-        margin-left: 160px;
-        margin-right: 160px;
-    }
-    @media (max-width: 768px) {
-        main {
-            margin-left: 20px;
-            margin-right: 20px;
-        }
-    }
+<svelte:head>
+    <title>{title}</title>
+</svelte:head>
 
-    .page-container {
-        display: flex;
-        flex-direction: column;
-        min-height: 100vh;
-    }
-</style>
-
-<div class="page-container">
-    <header>
-        <Header/>
-    </header>
-
-    <main>
-        <slot></slot>
+<div class="flex min-h-screen flex-col">
+    <Header />
+    <main class="mx-auto w-full flex-1 {widths[width]}">
+        <slot />
     </main>
-
-    <footer class="footer">
-        <Footer/>
-    </footer>
+    {#if joinPrompt}
+        <JoinPrompt />
+    {/if}
+    <Footer />
 </div>
