@@ -1,12 +1,50 @@
 <script lang="ts">
+    import { email, instagram, whatsapp } from '$lib/contact';
+    import { faqs } from '$lib/faqs';
     import Layout from '$lib/layout.svelte';
     import Section from '$lib/section.svelte';
 </script>
 
-<!-- Empty shell, the texts and the WhatsApp button follow in step 4. #AI-HELP: all headings -->
+<!-- #AI-HELP: page title and all section headings -->
 <Layout title="Mitmachen | Die Buchclub" joinPrompt={false}>
+    <!-- #AI-HELP: heading and the three steps -->
     <h1>Komm dazu</h1>
-    <Section id="nummer" title="Wer sieht meine Nummer?"></Section>
-    <Section id="fragen" title="Häufige Fragen"></Section>
-    <Section id="kontakt" title="Lieber erst fragen?"></Section>
+    <ol class="mt-4 list-decimal space-y-2 pl-6 text-lg">
+        <li>Tritt unserer WhatsApp-Community bei.</li>
+        <li>Such dir ein Treffen aus und tritt der Gruppe dafür bei.</li>
+        <li>Komm vorbei!</li>
+    </ol>
+
+    <Section id="nummer" title="Wer sieht meine Nummer?">
+        <!-- #AI-HELP -->
+        <p>
+            In der Community sehen nur die Admins deine Nummer. Trittst du der Gruppe für ein Treffen bei, sehen sie
+            auch die anderen in dieser Gruppe.
+        </p>
+        <!-- #AI-HELP: button text -->
+        <p><a class="btn btn-primary" href={whatsapp}>WhatsApp öffnen</a></p>
+    </Section>
+
+    <Section id="fragen" title="Häufige Fragen">
+        {#each faqs as { question, answer }}
+            <details class="collapse collapse-arrow bg-base-200">
+                <summary class="collapse-title font-bold">{question}</summary>
+                <div class="collapse-content space-y-2">
+                    {#each answer as paragraph}
+                        <p>{paragraph}</p>
+                    {/each}
+                </div>
+            </details>
+        {/each}
+    </Section>
+
+    <Section id="kontakt" title="Lieber erst fragen?">
+        <!-- #AI-HELP -->
+        <p>Schreib uns, wir freuen uns.</p>
+        <p class="flex flex-wrap gap-3">
+            <a class="btn btn-outline" href="mailto:{email}">E-Mail</a>
+            <a class="btn btn-outline" href={instagram}>Instagram</a>
+        </p>
+        <p>{email}</p>
+    </Section>
 </Layout>

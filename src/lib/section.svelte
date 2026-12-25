@@ -6,7 +6,7 @@
 
 <section {id} class="mt-10">
     <h2>{title}</h2>
-    <div class="mt-3">
+    <div class="mt-3 space-y-4">
         <slot />
     </div>
 </section>
