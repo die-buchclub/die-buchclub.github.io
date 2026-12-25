@@ -1,9 +1,10 @@
 {
   "id": 6,
   "title": "Die Blütezeit der Miss Jean Brodie",
+  "originalTitle": "The Prime of Miss Jean Brodie",
   "author": "Muriel Spark",
   "coverSrc": "/covers/brodie.jpg",
-  "discussed": "2024",
+  "discussed": "2024-09",
   "genre": "Klassiker",
   "pages": 170,
   "publicationYear": 1961,
@@ -19,6 +20,8 @@
     "Individualität",
     "Feminismus",
     "Freundschaft"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "Jean Brodie ist Lehrerin an einer schottischen Mädchenschule im Edinburgh der 1930er. Um sich herum schart sie eine Gruppe von sechs auserwählten jungen Mädchen, die überall als die elitäre „Brodie-Truppe“ bekannt sind.\n\nMiss Brodie hat einen eigenen Unterrichts- und Erziehungsstil entwickelt. Sie ignoriert den Lehrplan und erzählt unverblümt aus ihrem Leben: Sie berichtet von Reisen, Liebhabern, Kunst, Geschichte und Faschismus. Denn sie ist besonders angetan von Benito Mussolini und Adolf Hitler.\n\nIm Mittelpunkt steht Sandy, der bevorzugte Schützling. Auf nicht-lineare Art erfahren wir von ihrem Aufwachsen unter Brodies Fittichen. Ein Buch über Autorität, Erziehung, Sexualität, Religion und europäische Politik in den 1930er-Jahren.",
+  "aboutAuthor": "Muriel Spark war eine der bedeutendsten schottischen Schriftstellerinnen des 20. Jahrhunderts. „Die Blütezeit der Miss Jean Brodie“ ist ein Klassiker, der immer noch aktuell ist und wichtige Themen auf eine ganz besondere Art aufarbeitet."
 }
-

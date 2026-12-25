@@ -1,6 +1,7 @@
 {
   "id": 30,
   "title": "Memoiren einer Raumfahrerin",
+  "originalTitle": "Memoirs of a Spacewoman",
   "author": "Naomi Mitchison",
   "coverSrc": "/covers/platzhalter.svg",
   "discussed": "2026-12",
@@ -15,5 +16,8 @@
     "Wissenschaft",
     "Mutterschaft",
     "Moral"
-  ]
+  ],
+  "//": "#AI-HELP: summary, aboutAuthor",
+  "summary": "Mary reist zu fremden Planeten und lernt, mit den Lebewesen dort zu sprechen. Sie erzählt von ihren Begegnungen, von Liebe und Kindern und davon, wie weit man sich in andere hineinversetzen kann.",
+  "aboutAuthor": "Naomi Mitchison wurde 1897 in Edinburgh geboren und war eine schottische Autorin und Dichterin. Sie setzte sich für das Recht auf Verhütung ein, half 1934 in Wien Verfolgten des austrofaschistischen Regimes und wirkte ab 1963 als Stammesmutter in Botswana."
 }

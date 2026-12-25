@@ -7,5 +7,7 @@ export const entries: EntryGenerator = () => books.map((book) => ({ slug: bookSl
 export const load: PageLoad = ({ params }) => {
     const book = books.find((b) => bookSlug(b) === params.slug);
     if (!book) error(404, 'Dieses Buch haben wir nicht gefunden.'); // #AI-HELP
-    return { book };
+    // Neighbours on the shelf, which starts with the newest book
+    const index = books.indexOf(book);
+    return { book, newer: books[index + 1], older: books[index - 1] };
 };

@@ -1,9 +1,10 @@
 {
   "id": 13,
   "title": "I Who Have Never Known Men",
+  "originalTitle": "Moi qui n'ai pas connu les hommes",
   "author": "Jacqueline Harpman",
   "coverSrc": "/covers/harpman.jpg",
-  "discussed": "2025",
+  "discussed": "2025-02",
   "genre": "Science-Fiction & Dystopie",
   "pages": 208,
   "publicationYear": 1995,
@@ -15,5 +16,8 @@
     "Gefangenschaft",
     "Flucht",
     "Einsamkeit"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "In dieses Buch stürzt man sich am besten blind hinein, wir raten davon ab, vorher zu viel darüber zu lesen. Ganz grob:\n\nEine Gruppe von Frauen wird seit langer Zeit in einem Käfig gefangen gehalten. Unsere Protagonistin ist die Jüngste und kennt nur die Gefangenschaft, die anderen Frauen können sich nur bruchstückhaft an früher erinnern. Die schweigenden Wärter sind der einzige Berührungspunkt mit der Außenwelt, die sie brennend interessiert.",
+  "aboutAuthor": "Jacqueline Harpman war eine belgische Schriftstellerin und Psychotherapeutin mit Schwerpunkt Psychoanalyse."
 }

@@ -3,7 +3,7 @@
   "title": "Die Wand",
   "author": "Marlen Haushofer",
   "coverSrc": "/covers/wand.webp",
-  "discussed": "2025",
+  "discussed": "2025-08",
   "genre": "Klassiker",
   "pages": 208,
   "publicationYear": 1963,
@@ -14,5 +14,8 @@
     "Dystopie",
     "Landwirtschaft",
     "Depression"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "Eine Frau macht Urlaub in einer Berghütte und wartet dort besorgt auf ihre Begleiter, die einfach nicht zurückkommen. Als sie beschließt, sie zu suchen, wird sie von einer unsichtbaren Barriere daran gehindert, das Gelände zu verlassen. Sie ist auf sich allein gestellt.",
+  "aboutAuthor": "Marlen Haushofer ist eine der bekanntesten österreichischen Autorinnen. In „Die Wand“ fließen zentrale Erfahrungen der Nachkriegszeit und Themen wie Einsamkeit, Anpassung und innerer Rückzug ein."
 }

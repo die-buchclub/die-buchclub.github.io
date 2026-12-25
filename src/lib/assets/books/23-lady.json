@@ -3,7 +3,7 @@
   "title": "Lady Susan",
   "author": "Jane Austen",
   "coverSrc": "/covers/lady.jpg",
-  "discussed": "2026",
+  "discussed": "2026-02",
   "genre": "Klassiker",
   "pages": 180,
   "publicationYear": 1871,
@@ -13,5 +13,8 @@
     "Historisch",
     "Gaslighting",
     "Anti-Heldin"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "Im England des späten 18. Jahrhunderts gibt es keine umstrittenere Dame der High Society als Lady Susan. Sie ist schön, verwitwet und charmant, aber verfolgt von einem schlechten Ruf. Gerüchte über Affären und skandalöses Verhalten stehen ihr im Weg zur nächsten Ehe, und damit zu ihrer sozioökonomischen Absicherung als Frau.\n\nDoch es gibt nichts, was sich nicht mit durchdachten Spielzügen und dem ein oder anderen Flirt lösen lässt. Denn Lady Susan kennt die Spielregeln und weiß sie für sich zu nutzen.",
+  "aboutAuthor": "Jane Austen (1775–1817) zählt zu den ganz großen Klassikerinnen aus England, viele ihrer Werke sind weltbekannt. „Lady Susan“ ist ein früher und experimenteller Briefroman, der Sozialkritik mit Augenzwinkern verheiratet."
 }

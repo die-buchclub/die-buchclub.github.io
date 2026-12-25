@@ -1,9 +1,10 @@
 {
   "id": 17,
   "title": "Gesang der Fledermäuse",
+  "originalTitle": "Prowadź swój pług przez kości umarłych",
   "author": "Olga Tokarczuk",
   "coverSrc": "/covers/olga.jpg",
-  "discussed": "2025",
+  "discussed": "2025-06",
   "genre": "Gegenwart",
   "pages": 320,
   "publicationYear": 2009,
@@ -13,5 +14,8 @@
     "Gerechtigkeit",
     "Altern",
     "Rache"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "Janina Duszejko könnte man als Astrologie-Oma bezeichnen. Die ältere Frau lebt alleine in einem Dorf an der Grenze zwischen Polen und Tschechien. Ihr ist die Natur wichtig und sie achtet auf die Tiere und den Wald, deshalb hält sich ihre Trauer um den Tod von Bigfoot in Grenzen.\n\nIhr Nachbar Bigfoot ist plötzlich verstorben, in seinem Hals steckt ein Rehknochen. Für die Polizei eine klare Sache, doch nicht für Janina. Bigfoot war Wilderer, sie vermutet eine Rache der Natur. Als es weitere Todesfälle gibt, steht fest: Janina ist der Sache auf der Spur.",
+  "aboutAuthor": "Olga Tokarczuk ist eine polnische Psychologin und Trägerin des Literaturnobelpreises 2018. „Gesang der Fledermäuse“ wurde 2017 unter dem Titel „Die Spur“ (Pokot) verfilmt. Der Film wird als Öko-Thriller eingeordnet."
 }

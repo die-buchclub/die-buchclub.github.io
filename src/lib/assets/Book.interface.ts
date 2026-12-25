@@ -10,7 +10,7 @@ export interface Book {
     /** Reading order: the newest book has the highest id. */
     id: number;
     title: string;
-    /** Only if the title was translated. */
+    /** Title in the original language, only if it differs. Persian, Japanese and Bengali titles are in Latin letters. */
     originalTitle?: string;
     author: string;
     coverSrc: string;
@@ -22,10 +22,8 @@ export interface Book {
     publicationYear: number;
     country: string[];
     keywords?: string[];
-    /** Official text from the publisher, quoted word for word. */
-    blurb?: string;
-    /** Where the blurb comes from, e.g. the publisher's name. */
-    blurbSource?: string;
+    /** What the book is about, in two or three sentences of our own and without spoilers. */
+    summary?: string;
     /** Our own short text about the author. */
     aboutAuthor?: string;
 }

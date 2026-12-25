@@ -3,7 +3,7 @@
   "title": "Frankenstein",
   "author": "Mary Shelley",
   "coverSrc": "/covers/frankenstein.jpg",
-  "discussed": "2024",
+  "discussed": "2024-11",
   "genre": "Klassiker",
   "pages": 224,
   "publicationYear": 1818,
@@ -19,5 +19,8 @@
     "Abscheu",
     "Gesellschaft",
     "Außenseiter"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "Die Geschichte vom wiederauferstandenen Geschöpf kennen wir alle, die muss man wohl nicht weiter erklären.",
+  "aboutAuthor": "Mary Shelley verbrachte im Jahr 1816 einen verregneten Urlaub damit, die Idee von einem belebten Leichnam als Hauptfigur in einem Schauerroman auszuarbeiten. Heraus kam eine der bekanntesten Ikonen des Horrors. Eine wahre Klassikerin!"
 }

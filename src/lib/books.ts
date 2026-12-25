@@ -26,3 +26,14 @@ export function booksByYear(): { year: string; books: Book[] }[] {
     }
     return [...years].map(([year, books]) => ({ year, books }));
 }
+
+const months = [
+    'Jänner', 'Februar', 'März', 'April', 'Mai', 'Juni',
+    'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'
+];
+
+/** "2026-03" becomes "März 2026", and "2024" stays "2024". */
+export function formatDiscussed(book: Book): string {
+    const [year, month] = book.discussed.split('-');
+    return month ? `${months[Number(month) - 1]} ${year}` : year;
+}

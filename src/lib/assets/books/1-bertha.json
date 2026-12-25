@@ -3,7 +3,7 @@
   "title": "Die Waffen nieder!",
   "author": "Bertha von Suttner",
   "coverSrc": "/covers/bertha.jpg",
-  "discussed": "2024",
+  "discussed": "2024-04",
   "genre": "Klassiker",
   "pages": 330,
   "publicationYear": 1889,
@@ -19,5 +19,7 @@
     "Zerstörung",
     "Feminismus",
     "Militär"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "Ein unglaublich einflussreiches Buch einer eindrucksvollen Frau rund um die Themen Krieg, Frieden und die Rolle der Frau in der Kriegsgesellschaft."
 }

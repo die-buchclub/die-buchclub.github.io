@@ -1,9 +1,10 @@
 {
   "id": 14,
-  "title": "Aufbrechen (Nervous Conditions)",
+  "title": "Aufbrechen",
+  "originalTitle": "Nervous Conditions",
   "author": "Tsitsi Dangarembga",
   "coverSrc": "/covers/tsitsi.jpg",
-  "discussed": "2025",
+  "discussed": "2025-03",
   "genre": "Erwachsenwerden",
   "pages": 204,
   "publicationYear": 1988,
@@ -17,5 +18,8 @@
     "Rassismus",
     "Bildung",
     "Armut"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "Tambudzai Sigauke, auch Tambu genannt, ist ein junges Mädchen, das im Simbabwe der 1960er-Jahre auf dem Land aufwächst. Ihre Familie ist eher arm, Tambus Mutter erwirtschaftet das Nötigste aus dem Ertrag der Felder und des Gartens. Ihr Vater ist keine große Hilfe, übernimmt aber trotzdem die Führungsrolle in der Familie.\n\nAlle Ressourcen, vor allem die des wohlhabenden Onkels Babamukuru, werden in Tambus Bruder Nhamo gesteckt, der als Einziger eine konsistente Schulbildung erhält, während Tambu und ihre Schwestern nur unregelmäßig die Schule besuchen dürfen.\n\nTambu findet das ungerecht, stößt aber nur auf Unverständnis: Wozu braucht eine Hausfrau eine Schulbildung? Bis sich plötzlich die Lage ändert und sich eine Chance für sie ergibt.",
+  "aboutAuthor": "Tsitsi Dangarembga ist eine mehrfach ausgezeichnete simbabwische Autorin und Regisseurin. „Aufbrechen“ ist der erste Teil einer Trilogie und wurde 2018 in die BBC-Liste der „100 stories that shaped the world“ aufgenommen."
 }

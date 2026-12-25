@@ -1,9 +1,10 @@
 {
   "id": 12,
   "title": "Frauen ohne Männer",
+  "originalTitle": "Zanan bedun-e mardan",
   "author": "Shahrnush Parsipur",
   "coverSrc": "/covers/parsipur.jpeg",
-  "discussed": "2025",
+  "discussed": "2025-01",
   "genre": "Fantasy & Magisches",
   "pages": 138,
   "publicationYear": 1989,
@@ -15,5 +16,8 @@
     "Wiedergeburt",
     "Feminismus",
     "Magie"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "Wir begleiten fünf Frauen aus dem Teheran der 50er-Jahre: Jede passt auf ihre eigene Art nicht in die patriarchale Gesellschaft. Trotz ihrer unterschiedlichen Herkunft finden sie zueinander und flüchten aufs Land, und in subtil humorvolle, phantastische Wendungen.",
+  "aboutAuthor": "Shahrnush Parsipurs Roman wurde im Iran verboten. Sie selbst saß mehrmals im iranischen Gefängnis, einmal über vier Jahre lang. Der gleichnamige Film „Women Without Men“ wurde 2009 bei den Filmfestspielen in Venedig ausgezeichnet."
 }

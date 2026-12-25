@@ -1,6 +1,7 @@
 {
   "id": 26,
   "title": "Sehr blaue Augen",
+  "originalTitle": "The Bluest Eye",
   "author": "Toni Morrison",
   "coverSrc": "/covers/blaue-augen.jpg",
   "discussed": "2026-05",
@@ -16,5 +17,8 @@
     "Familie",
     "Armut",
     "Afroamerikanisch"
-  ]
+  ],
+  "//": "#AI-HELP: own texts, typos and small errors corrected",
+  "summary": "Pecola Breedlove ist ein elfjähriges Mädchen, das im Ohio der 1940er-Jahre aufwächst. Ihre traumatische Geschichte wird aus mehreren Perspektiven und mit Zeitsprüngen erzählt. Zu Beginn wird Pecola von den MacTeers als Pflegekind aufgenommen.\n\nVon der neunjährigen Claudia MacTeer erfährt man von Pecolas Erfahrungen mit Armut, Rassismus, sexuellem Missbrauch und dem Wunsch nach blauen Augen, danach, endlich schön und geliebt zu sein.",
+  "aboutAuthor": "Toni Morrison (1931–2019) war die erste Schwarze Autorin, die den Literaturnobelpreis erhielt. Ihre Werke stellen das Leben von Schwarzen Frauen in den Vordergrund und zählen zu den Grundsteinen der afroamerikanischen Literatur."
 }
