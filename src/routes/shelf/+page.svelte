@@ -2,17 +2,7 @@
     import Layout from '../../lib/layout.svelte';
     import Charts from './charts.svelte';
     import Bookshelf from './bookshelf.svelte';
-    import type {Book} from "$lib/assets/Book.interface";
-
-    let books: Book[] = [];
-
-    const modules = import.meta.glob('$lib/assets/books/*.json', {eager: true});
-    for (const path in modules) {
-        const module = modules[path];
-        books.push(module.default);
-    }
-
-    books.sort((a, b) => a.id - b.id);
+    import {books} from "$lib/books";
 
     let toggle = true;
 

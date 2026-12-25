@@ -3,8 +3,7 @@
     import d3Cloud from 'd3-cloud';
     import { descending, extent, rollups } from 'd3-array';
 
-    // Import JSON data synchronously
-    const modules = import.meta.glob('/src/lib/assets/books/*.json', { eager: true });
+    import { books } from '$lib/books';
 
     export let fontSize = 20;
     export let maxWords = 100;
@@ -101,14 +100,8 @@
     }
 
     onMount(() => {
-        // Extract keywords from all JSON files
-        let allKeywords = [];
-        for (const path in modules) {
-            const module = modules[path];
-            if (module.keywords) {
-                allKeywords = [...allKeywords, ...module.keywords];
-            }
-        }
+        // Extract keywords from all books
+        const allKeywords = books.flatMap((book) => book.keywords ?? []);
 
         // Concatenate keywords into a single string
         text = allKeywords.join(" ");

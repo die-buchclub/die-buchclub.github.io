@@ -1,17 +1,8 @@
 <script  lang="ts">
-    import type { Book } from "$lib/assets/Book.interface";
+    import { books as allBooks } from "$lib/books";
     import {base} from "$app/paths";
 
-    let books: Book[] = [];
-
-    const modules = import.meta.glob('$lib/assets/books/*.json', { eager: true });
-
-    for (const path in modules) {
-        const module = modules[path];
-        books.push(module.default);
-    }
-
-    books = books.sort(() => Math.random() - 0.5);
+    const books = [...allBooks].sort(() => Math.random() - 0.5);
 
     const rows = 4;
     const colsVisible = 5;
