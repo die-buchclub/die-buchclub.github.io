@@ -1,0 +1,1 @@
+import{r as e}from"../chunks/index.BH6OHt0f.js";import{b as o}from"../chunks/control.C_1yp7us.js";const r=()=>e(308,`${o}/mitmachen/`),i=Object.freeze(Object.defineProperty({__proto__:null,load:r},Symbol.toStringTag,{value:"Module"}));export{i as universal};
