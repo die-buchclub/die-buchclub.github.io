@@ -6,7 +6,7 @@
     import { books } from '$lib/books';
 
     export let fontSize = 20;
-    export let maxWords = 100;
+    export let maxWords = 200;
     export let wordPadding = 2;
 
     let dimensions = {

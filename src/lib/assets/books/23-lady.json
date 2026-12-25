@@ -3,9 +3,9 @@
   "title": "Lady Susan",
   "author": "Jane Austen",
   "coverSrc": "/covers/lady.jpg",
-  "year": "2026",
-  "genre": "Romance",
-  "pages": 180 ,
+  "discussed": "2026",
+  "genre": "Klassiker",
+  "pages": 180,
   "publicationYear": 1871,
   "country": ["England"],
   "keywords": [
